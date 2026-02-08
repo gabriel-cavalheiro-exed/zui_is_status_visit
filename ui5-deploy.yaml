@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=https://sap.github.io/ui5-tooling/schema/ui5.yaml.json
+
+specVersion: "4.0"
+metadata:
+  name: br.com.gamma.zuiisstatusvisit
+type: application
+builder:
+  resources:
+    excludes:
+      - /test/**
+      - /localService/**
+  customTasks:
+    - name: deploy-to-abap
+      afterTask: generateCachebusterInfo
+      configuration:
+        target:
+          url: https://my430374.s4hana.cloud.sap/
+          authenticationType: reentranceTicket # SAML support for vscode
+        app:
+          name: ZUIRAPISSTSVIS
+          description: App RAP - Inside Sales - Status da Visita do Cliente
+          package: ZRAP_STATUS_VISITA
+          transport: BWPK900098
+        exclude:
+          - /test/

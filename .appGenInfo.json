@@ -1,0 +1,29 @@
+{
+  "generationParameters": {
+    "generationDate": "Sun Feb 08 2026 19:09:21 GMT-0300 (Brasilia Standard Time)",
+    "generatorPlatform": "Visual Studio Code",
+    "serviceType": "OData URL",
+    "metadataFilename": "",
+    "serviceUrl": "https://my430374.s4hana.cloud.sap/sap/opu/odata4/sap/zui_is_status_visit_o4/srvd/sap/zui_is_status_visit/0001",
+    "appName": "zui_is_status_visit",
+    "appTitle": "Status Visita",
+    "appDescription": "Inside Sales - Status da Visita do Cliente",
+    "appNamespace": "br.com.gamma",
+    "ui5Theme": "sap_horizon",
+    "ui5Version": "1.136.12",
+    "enableCodeAssist": false,
+    "enableEslint": false,
+    "enableTypeScript": false,
+    "showMockDataInfo": true,
+    "generatorVersion": "1.20.0",
+    "template": "List Report Page V4",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [
+      {
+        "type": "Main Entity",
+        "value": "ZC_IS_STATUS_VISIT"
+      }
+    ],
+    "launchText": "To launch the generated application, run the following from the generated application root folder:\n\n```\n    npm start\n```"
+  }
+}
