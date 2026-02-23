@@ -34,6 +34,20 @@
           "odataVersion": "4.0"
         }
       }
+    },
+    "crossNavigation": {
+      "inbounds": {
+        "zui_is_status_visit-manage": {
+          "semanticObject": "zui_is_status_visit",
+          "action": "manage",
+          "title": "{{zui_is_status_visit-manage.flpTitle}}",
+          "subTitle": "{{zui_is_status_visit-manage.flpSubtitle}}",
+          "signature": {
+            "parameters": {},
+            "additionalParameters": "allowed"
+          }
+        }
+      }
     }
   },
   "sap.ui": {
